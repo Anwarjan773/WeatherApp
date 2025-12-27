@@ -8,7 +8,7 @@ export default defineConfig({
         darkMode: "class", // enable class-based dark mode
         theme: { extend: {} },
         content: ["./index.html", "./src/**/*.{js,jsx,ts,tsx}"],
-        base: "/WeatherApp",
+        base: "/WeatherApp/",
       },
     }),
   ],
